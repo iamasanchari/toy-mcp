@@ -1,0 +1,26 @@
+{
+  "name": "toy-mcp",
+  "version": "1.0.0",
+  "description": "minimal MCP server for learning",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamasanchari/toy-mcp.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/iamasanchari/toy-mcp/issues"
+  },
+  "homepage": "https://github.com/iamasanchari/toy-mcp#readme",
+  "dependencies": {
+    "@modelcontextprotocol/inspector": "^2.13.0",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  }
+}
